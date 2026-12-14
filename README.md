@@ -2,7 +2,7 @@
 
 **Student:** Md. Foisal Hossen Chowdhury · **ID:** C253077 · **Section:** 3AM, CSE, IIUC
 **Course:** Software Development I (CSE-2340) · **Assessment:** Mini Project 5–6 (MP5 + MP6)
-**Live site:** `https://YOUR-APP.vercel.app` *(replace with the deployed URL)*
+**Live site:** `[https://YOUR-APP.vercel.app](https://campus-workspace-two.vercel.app/)`
 
 Campus Workspace is a small online workspace where students sign in with their institutional email (`.ac.bd`) and keep private notes. It extends the earlier **Secure Login Portal and Notes** project (Firebase Authentication, Google sign-in, protected dashboard, Firestore notes) with a landing page, multi-page routing, reusable components, ShadCN/ui and a responsive layout.
 
